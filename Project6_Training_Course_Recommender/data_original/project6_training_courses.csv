@@ -1,0 +1,25 @@
+course_id,course_title,skills,level,hours
+CR001,Reporting Level 1,Excel SQL dashboards reporting,Beginner,6
+CR002,Data Analytics Level 1,Python data analysis automation,Beginner,6
+CR003,Security Level 1,Cybersecurity network security risk,Beginner,6
+CR004,Leadership Level 1,Leadership project management communication,Beginner,6
+CR005,Cloud Operations Level 1,Cloud systems administration deployment,Beginner,6
+CR006,Marketing Analytics Level 1,Marketing customer analytics sales,Beginner,6
+CR007,Reporting Level 2,Excel SQL dashboards reporting,Intermediate,10
+CR008,Data Analytics Level 2,Python data analysis automation,Intermediate,10
+CR009,Security Level 2,Cybersecurity network security risk,Intermediate,10
+CR010,Leadership Level 2,Leadership project management communication,Intermediate,10
+CR011,Cloud Operations Level 2,Cloud systems administration deployment,Intermediate,10
+CR012,Marketing Analytics Level 2,Marketing customer analytics sales,Intermediate,10
+CR013,Reporting Level 3,Excel SQL dashboards reporting,Advanced,14
+CR014,Data Analytics Level 3,Python data analysis automation,Advanced,14
+CR015,Security Level 3,Cybersecurity network security risk,Advanced,14
+CR016,Leadership Level 3,Leadership project management communication,Advanced,14
+CR017,Cloud Operations Level 3,Cloud systems administration deployment,Advanced,14
+CR018,Marketing Analytics Level 3,Marketing customer analytics sales,Advanced,14
+CR019,Reporting Level 4,Excel SQL dashboards reporting,Beginner,8
+CR020,Data Analytics Level 4,Python data analysis automation,Beginner,8
+CR021,Security Level 4,Cybersecurity network security risk,Beginner,8
+CR022,Leadership Level 4,Leadership project management communication,Beginner,8
+CR023,Cloud Operations Level 4,Cloud systems administration deployment,Beginner,8
+CR024,Marketing Analytics Level 4,Marketing customer analytics sales,Beginner,8

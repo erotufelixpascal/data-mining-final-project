@@ -1,0 +1,4 @@
+branch_name,region,sale_lines,units_sold,revenue_ugx,pct_of_total
+Mbarara,Western,249,858,59289000,33.8
+Jinja,Eastern,258,853,58786000,33.5
+Kampala,Central,243,845,57547000,32.8

@@ -1,0 +1,304 @@
+{
+  "raw_rows": 3274,
+  "dup_lines_within_basket": 0,
+  "missing": 0,
+  "n_baskets": 700,
+  "basket_size_mean": 4.68,
+  "basket_size_median": 5.0,
+  "basket_size_min": 2,
+  "basket_size_max": 7,
+  "n_items": 16,
+  "top10": [
+    {
+      "item": "Tea",
+      "baskets": 266,
+      "support": 0.38
+    },
+    {
+      "item": "Milk",
+      "baskets": 265,
+      "support": 0.379
+    },
+    {
+      "item": "Detergent",
+      "baskets": 260,
+      "support": 0.371
+    },
+    {
+      "item": "Sugar",
+      "baskets": 255,
+      "support": 0.364
+    },
+    {
+      "item": "Beans",
+      "baskets": 254,
+      "support": 0.363
+    },
+    {
+      "item": "Rice",
+      "baskets": 248,
+      "support": 0.354
+    },
+    {
+      "item": "Soap",
+      "baskets": 239,
+      "support": 0.341
+    },
+    {
+      "item": "Bread",
+      "baskets": 238,
+      "support": 0.34
+    },
+    {
+      "item": "Toothpaste",
+      "baskets": 174,
+      "support": 0.249
+    },
+    {
+      "item": "Pasta",
+      "baskets": 170,
+      "support": 0.243
+    }
+  ],
+  "itemsets_by_length": {
+    "1": 16,
+    "2": 98,
+    "3": 29
+  },
+  "support_sensitivity": [
+    {
+      "min_support": 0.03,
+      "size_1": 16,
+      "size_2": 118,
+      "size_3": 60.0,
+      "size_4": 1.0
+    },
+    {
+      "min_support": 0.04,
+      "size_1": 16,
+      "size_2": 110,
+      "size_3": 53.0,
+      "size_4": 0.0
+    },
+    {
+      "min_support": 0.05,
+      "size_1": 16,
+      "size_2": 98,
+      "size_3": 29.0,
+      "size_4": 0.0
+    },
+    {
+      "min_support": 0.08,
+      "size_1": 16,
+      "size_2": 47,
+      "size_3": 0.0,
+      "size_4": 0.0
+    },
+    {
+      "min_support": 0.1,
+      "size_1": 16,
+      "size_2": 21,
+      "size_3": 0.0,
+      "size_4": 0.0
+    },
+    {
+      "min_support": 0.15,
+      "size_1": 16,
+      "size_2": 4,
+      "size_3": 0.0,
+      "size_4": 0.0
+    }
+  ],
+  "n_rules_all": 68,
+  "n_rules_lift_ok": 66,
+  "n_trivial": 2,
+  "n_headline": 8,
+  "n_three": 58,
+  "n_three_core": 58,
+  "three_support_range": [
+    0.05,
+    0.06714285714285714
+  ],
+  "three_baskets_range": [
+    35,
+    47
+  ],
+  "headline_rules": [
+    {
+      "antecedent": "Milk",
+      "consequent": "Bread",
+      "support": 0.2229,
+      "confidence": 0.5887,
+      "lift": 1.7314,
+      "baskets_with_rule": 156
+    },
+    {
+      "antecedent": "Bread",
+      "consequent": "Milk",
+      "support": 0.2229,
+      "confidence": 0.6555,
+      "lift": 1.7314,
+      "baskets_with_rule": 156
+    },
+    {
+      "antecedent": "Soap",
+      "consequent": "Detergent",
+      "support": 0.2186,
+      "confidence": 0.6402,
+      "lift": 1.7235,
+      "baskets_with_rule": 153
+    },
+    {
+      "antecedent": "Detergent",
+      "consequent": "Soap",
+      "support": 0.2186,
+      "confidence": 0.5885,
+      "lift": 1.7235,
+      "baskets_with_rule": 153
+    },
+    {
+      "antecedent": "Beans",
+      "consequent": "Rice",
+      "support": 0.22,
+      "confidence": 0.6063,
+      "lift": 1.7113,
+      "baskets_with_rule": 154
+    },
+    {
+      "antecedent": "Rice",
+      "consequent": "Beans",
+      "support": 0.22,
+      "confidence": 0.621,
+      "lift": 1.7113,
+      "baskets_with_rule": 154
+    },
+    {
+      "antecedent": "Tea",
+      "consequent": "Sugar",
+      "support": 0.2271,
+      "confidence": 0.5977,
+      "lift": 1.6409,
+      "baskets_with_rule": 159
+    },
+    {
+      "antecedent": "Sugar",
+      "consequent": "Tea",
+      "support": 0.2271,
+      "confidence": 0.6235,
+      "lift": 1.6409,
+      "baskets_with_rule": 159
+    }
+  ],
+  "top_three_item_rules": [
+    {
+      "antecedent": "Detergent, Toothpaste",
+      "consequent": "Soap",
+      "support": 0.0514,
+      "confidence": 0.6923,
+      "lift": 2.0277,
+      "baskets_with_rule": 36
+    },
+    {
+      "antecedent": "Biscuits, Detergent",
+      "consequent": "Soap",
+      "support": 0.0514,
+      "confidence": 0.6923,
+      "lift": 2.0277,
+      "baskets_with_rule": 36
+    },
+    {
+      "antecedent": "Flour, Milk",
+      "consequent": "Bread",
+      "support": 0.05,
+      "confidence": 0.6731,
+      "lift": 1.9796,
+      "baskets_with_rule": 35
+    },
+    {
+      "antecedent": "Beans, Pasta",
+      "consequent": "Rice",
+      "support": 0.0586,
+      "confidence": 0.6833,
+      "lift": 1.9288,
+      "baskets_with_rule": 41
+    },
+    {
+      "antecedent": "Detergent, Flour",
+      "consequent": "Soap",
+      "support": 0.0529,
+      "confidence": 0.6491,
+      "lift": 1.9012,
+      "baskets_with_rule": 37
+    }
+  ],
+  "trivial_rules": [
+    {
+      "antecedent": "Biscuits",
+      "consequent": "Milk",
+      "support": 0.0886,
+      "confidence": 0.4161,
+      "lift": 1.0992,
+      "baskets_with_rule": 62
+    },
+    {
+      "antecedent": "Biscuits",
+      "consequent": "Tea",
+      "support": 0.0886,
+      "confidence": 0.4161,
+      "lift": 1.095,
+      "baskets_with_rule": 62
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "Bread + Milk",
+      "support": 0.2229,
+      "lift": 1.7314,
+      "baskets": 156,
+      "best_confidence": 0.6555
+    },
+    {
+      "pair": "Detergent + Soap",
+      "support": 0.2186,
+      "lift": 1.7235,
+      "baskets": 153,
+      "best_confidence": 0.6402
+    },
+    {
+      "pair": "Beans + Rice",
+      "support": 0.22,
+      "lift": 1.7113,
+      "baskets": 154,
+      "best_confidence": 0.621
+    },
+    {
+      "pair": "Sugar + Tea",
+      "support": 0.2271,
+      "lift": 1.6409,
+      "baskets": 159,
+      "best_confidence": 0.6235
+    }
+  ],
+  "proposals": [
+    {
+      "action": "Bundle / combo price",
+      "rule": "Bread \u2192 Milk",
+      "text": "Create a 'Bread + Milk' combo with a small discount at the shelf and at checkout. Bread buyers already pick Milk 66% of the time (lift 1.73); a bundle aims to convert the remaining 34%."
+    },
+    {
+      "action": "Adjacent placement",
+      "rule": "Soap \u2192 Detergent",
+      "text": "Place Detergent + Soap next to each other (or a secondary display of Detergent beside Soap). 22% of all baskets (153 of 700) contain both, and Soap buyers take Detergent 64% of the time (lift 1.72)."
+    },
+    {
+      "action": "Cross-sell prompt / coupon",
+      "rule": "Rice \u2192 Beans",
+      "text": "When Rice is scanned, print a checkout coupon or have cashiers/the app suggest Beans. Confidence 62% and lift 1.71 show Beans is far more likely in Rice baskets than average."
+    }
+  ],
+  "thresholds": {
+    "min_support": 0.05,
+    "min_confidence": 0.4,
+    "min_lift_useful": 1.2
+  }
+}

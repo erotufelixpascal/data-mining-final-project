@@ -1,0 +1,13 @@
+product_key,product_id,product_name,category,reference_price_ugx
+1,S001,Groceries 1,Groceries,119000
+2,S002,Groceries 2,Groceries,82000
+3,S003,Groceries 3,Groceries,47000
+4,S004,Groceries 4,Groceries,70000
+5,S005,Household 1,Household,114000
+6,S006,Household 2,Household,24000
+7,S007,Household 3,Household,76000
+8,S008,Household 4,Household,79000
+9,S009,Stationery 1,Stationery,96000
+10,S010,Stationery 2,Stationery,45000
+11,S011,Stationery 3,Stationery,38000
+12,S012,Stationery 4,Stationery,30000

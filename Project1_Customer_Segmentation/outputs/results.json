@@ -1,0 +1,349 @@
+{
+  "n_raw": 450,
+  "n_clean": 450,
+  "dq_checks": {
+    "missing values (any column)": 0,
+    "duplicate rows": 0,
+    "duplicate customer_id": 0,
+    "non-numeric feature values": 0,
+    "negative values": 0,
+    "visits = 0 but spend > 0 (inconsistent)": 0,
+    "basket items < 1 (impossible for a visit)": 0,
+    "visits not a whole number": 0
+  },
+  "describe": {
+    "count": {
+      "monthly_visits": 450.0,
+      "monthly_spend_ugx": 450.0,
+      "avg_basket_items": 450.0,
+      "membership_months": 450.0
+    },
+    "mean": {
+      "monthly_visits": 9.6,
+      "monthly_spend_ugx": 287155.6,
+      "avg_basket_items": 4.5,
+      "membership_months": 25.2
+    },
+    "std": {
+      "monthly_visits": 6.0,
+      "monthly_spend_ugx": 209035.0,
+      "avg_basket_items": 2.2,
+      "membership_months": 13.9
+    },
+    "min": {
+      "monthly_visits": 1.0,
+      "monthly_spend_ugx": 20000.0,
+      "avg_basket_items": 1.0,
+      "membership_months": 1.0
+    },
+    "25%": {
+      "monthly_visits": 4.0,
+      "monthly_spend_ugx": 82250.0,
+      "avg_basket_items": 2.7,
+      "membership_months": 13.0
+    },
+    "50%": {
+      "monthly_visits": 9.0,
+      "monthly_spend_ugx": 260000.0,
+      "avg_basket_items": 4.5,
+      "membership_months": 25.0
+    },
+    "75%": {
+      "monthly_visits": 16.0,
+      "monthly_spend_ugx": 433750.0,
+      "avg_basket_items": 6.4,
+      "membership_months": 38.0
+    },
+    "max": {
+      "monthly_visits": 21.0,
+      "monthly_spend_ugx": 923000.0,
+      "avg_basket_items": 9.0,
+      "membership_months": 48.0
+    }
+  },
+  "corr": {
+    "monthly_visits": {
+      "monthly_visits": 1.0,
+      "monthly_spend_ugx": 0.86,
+      "avg_basket_items": 0.86,
+      "membership_months": 0.03
+    },
+    "monthly_spend_ugx": {
+      "monthly_visits": 0.86,
+      "monthly_spend_ugx": 1.0,
+      "avg_basket_items": 0.79,
+      "membership_months": 0.01
+    },
+    "avg_basket_items": {
+      "monthly_visits": 0.86,
+      "monthly_spend_ugx": 0.79,
+      "avg_basket_items": 1.0,
+      "membership_months": 0.03
+    },
+    "membership_months": {
+      "monthly_visits": 0.03,
+      "monthly_spend_ugx": 0.01,
+      "avg_basket_items": 0.03,
+      "membership_months": 1.0
+    }
+  },
+  "median_spend_per_visit": 29542.483660130718,
+  "k_comparison": [
+    {
+      "k": 2,
+      "inertia": 882.7,
+      "silhouette": 0.445,
+      "cluster_sizes": [
+        297,
+        153
+      ]
+    },
+    {
+      "k": 3,
+      "inertia": 647.1,
+      "silhouette": 0.374,
+      "cluster_sizes": [
+        152,
+        150,
+        148
+      ]
+    },
+    {
+      "k": 4,
+      "inertia": 506.9,
+      "silhouette": 0.36,
+      "cluster_sizes": [
+        147,
+        120,
+        98,
+        85
+      ]
+    },
+    {
+      "k": 5,
+      "inertia": 404.6,
+      "silhouette": 0.353,
+      "cluster_sizes": [
+        121,
+        94,
+        86,
+        80,
+        69
+      ]
+    },
+    {
+      "k": 6,
+      "inertia": 314.0,
+      "silhouette": 0.381,
+      "cluster_sizes": [
+        78,
+        76,
+        76,
+        75,
+        73,
+        72
+      ]
+    },
+    {
+      "k": 7,
+      "inertia": 281.9,
+      "silhouette": 0.371,
+      "cluster_sizes": [
+        80,
+        76,
+        75,
+        69,
+        59,
+        53,
+        38
+      ]
+    },
+    {
+      "k": 8,
+      "inertia": 258.4,
+      "silhouette": 0.353,
+      "cluster_sizes": [
+        77,
+        73,
+        59,
+        57,
+        53,
+        48,
+        45,
+        38
+      ]
+    }
+  ],
+  "profiles": {
+    "2": [
+      {
+        "cluster": 1,
+        "customers": 153,
+        "monthly_visits": 17.0,
+        "monthly_spend_ugx": 524581.7,
+        "avg_basket_items": 6.8,
+        "membership_months": 25.9
+      },
+      {
+        "cluster": 0,
+        "customers": 297,
+        "monthly_visits": 5.8,
+        "monthly_spend_ugx": 164845.1,
+        "avg_basket_items": 3.3,
+        "membership_months": 24.8
+      }
+    ],
+    "3": [
+      {
+        "cluster": 1,
+        "customers": 152,
+        "monthly_visits": 17.0,
+        "monthly_spend_ugx": 525296.1,
+        "avg_basket_items": 6.8,
+        "membership_months": 25.9
+      },
+      {
+        "cluster": 2,
+        "customers": 150,
+        "monthly_visits": 5.8,
+        "monthly_spend_ugx": 166826.7,
+        "avg_basket_items": 3.2,
+        "membership_months": 37.1
+      },
+      {
+        "cluster": 0,
+        "customers": 148,
+        "monthly_visits": 5.9,
+        "monthly_spend_ugx": 164533.8,
+        "avg_basket_items": 3.4,
+        "membership_months": 12.4
+      }
+    ],
+    "4": [
+      {
+        "cluster": 0,
+        "customers": 147,
+        "monthly_visits": 17.1,
+        "monthly_spend_ugx": 534108.8,
+        "avg_basket_items": 6.9,
+        "membership_months": 25.7
+      },
+      {
+        "cluster": 3,
+        "customers": 98,
+        "monthly_visits": 8.9,
+        "monthly_spend_ugx": 265091.8,
+        "avg_basket_items": 4.7,
+        "membership_months": 33.9
+      },
+      {
+        "cluster": 1,
+        "customers": 120,
+        "monthly_visits": 5.6,
+        "monthly_spend_ugx": 157483.3,
+        "avg_basket_items": 3.2,
+        "membership_months": 10.4
+      },
+      {
+        "cluster": 2,
+        "customers": 85,
+        "monthly_visits": 2.9,
+        "monthly_spend_ugx": 68576.5,
+        "avg_basket_items": 1.9,
+        "membership_months": 35.2
+      }
+    ]
+  },
+  "stability_ari": {
+    "3": 0.965,
+    "4": 0.999,
+    "6": 0.987
+  },
+  "k_final": 6,
+  "stability_ari_mean": 0.987,
+  "silhouette_final": 0.381,
+  "segments": [
+    {
+      "cluster": 5,
+      "customers": 76,
+      "monthly_visits": 17.2,
+      "monthly_spend_ugx": 511578.9,
+      "avg_basket_items": 7.0,
+      "membership_months": 37.0,
+      "share_pct": 16.9,
+      "revenue_share_pct": 30.1,
+      "segment": "High-value loyalists",
+      "recommended_action": "Recognise and retain: top loyalty tier (points multiplier, priority service, early access to new stock); never let their staple lines go out of stock."
+    },
+    {
+      "cluster": 2,
+      "customers": 72,
+      "monthly_visits": 17.1,
+      "monthly_spend_ugx": 554041.7,
+      "avg_basket_items": 6.7,
+      "membership_months": 14.1,
+      "share_pct": 16.0,
+      "revenue_share_pct": 30.9,
+      "segment": "High-value newcomers",
+      "recommended_action": "Lock in the relationship early: fast-track them to the top loyalty tier and send a personal thank-you offer at their first membership anniversary."
+    },
+    {
+      "cluster": 1,
+      "customers": 78,
+      "monthly_visits": 8.9,
+      "monthly_spend_ugx": 267833.3,
+      "avg_basket_items": 4.6,
+      "membership_months": 37.1,
+      "share_pct": 17.3,
+      "revenue_share_pct": 16.2,
+      "segment": "Regular established",
+      "recommended_action": "Grow basket size: bundle and 'spend X more, get Y' offers on complementary items; tenure-anniversary rewards."
+    },
+    {
+      "cluster": 4,
+      "customers": 76,
+      "monthly_visits": 8.6,
+      "monthly_spend_ugx": 253223.7,
+      "avg_basket_items": 4.5,
+      "membership_months": 12.4,
+      "share_pct": 16.9,
+      "revenue_share_pct": 14.9,
+      "segment": "Regular newcomers",
+      "recommended_action": "Build the habit: visit-streak rewards (e.g. 5th visit in a month earns a voucher) to move them toward high-value behaviour."
+    },
+    {
+      "cluster": 0,
+      "customers": 75,
+      "monthly_visits": 3.0,
+      "monthly_spend_ugx": 68080.0,
+      "avg_basket_items": 1.9,
+      "membership_months": 36.9,
+      "share_pct": 16.7,
+      "revenue_share_pct": 4.0,
+      "segment": "Light established",
+      "recommended_action": "Re-activate at low cost: SMS/WhatsApp reminders with time-limited vouchers on everyday essentials; ask what would bring them in more often."
+    },
+    {
+      "cluster": 3,
+      "customers": 73,
+      "monthly_visits": 2.9,
+      "monthly_spend_ugx": 71328.8,
+      "avg_basket_items": 2.2,
+      "membership_months": 12.5,
+      "share_pct": 16.2,
+      "revenue_share_pct": 4.0,
+      "segment": "Light newcomers",
+      "recommended_action": "Onboarding: welcome series and a second-/third-visit coupon so early interest becomes a routine \u2014 the cheapest time to influence behaviour."
+    }
+  ],
+  "overall_means": {
+    "monthly_visits": 9.6,
+    "monthly_spend_ugx": 287155.6,
+    "avg_basket_items": 4.5,
+    "membership_months": 25.2
+  },
+  "pca_var": [
+    0.67,
+    0.25
+  ]
+}

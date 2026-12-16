@@ -1,0 +1,353 @@
+{
+  "n_emp": 90,
+  "n_courses": 24,
+  "n_completions": 135,
+  "dq_checks": {
+    "duplicate employee_id": 0,
+    "duplicate course_id": 0,
+    "duplicate completion rows": 0,
+    "completions with unknown employee_id": 0,
+    "completions with unknown course_id": 0,
+    "employees with blank interest text": 0,
+    "courses with non-positive hours": 0
+  },
+  "completions_per_emp": {
+    "1": 45,
+    "2": 45
+  },
+  "dept_counts": {
+    "IT": 45,
+    "Finance": 15,
+    "HR": 15,
+    "Sales": 15
+  },
+  "samples": {
+    "E001": {
+      "department": "Finance",
+      "interest": "Excel SQL dashboards reporting",
+      "completed": [
+        "CR001 Reporting Level 1 (Beginner)",
+        "CR013 Reporting Level 3 (Advanced)"
+      ],
+      "recs": [
+        {
+          "rank": 1,
+          "course_id": "CR019",
+          "course_title": "Reporting Level 4",
+          "level": "Beginner",
+          "hours": 8,
+          "similarity": 0.893,
+          "match": "interest match",
+          "why": "This course covers dashboards, excel, reporting and sql - the same topics you listed as your interest ('Excel SQL dashboards reporting'). You have already done the Advanced Reporting course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 2,
+          "course_id": "CR007",
+          "course_title": "Reporting Level 2",
+          "level": "Intermediate",
+          "hours": 10,
+          "similarity": 0.893,
+          "match": "interest match",
+          "why": "This course covers dashboards, excel, reporting and sql - the same topics you listed as your interest ('Excel SQL dashboards reporting'). You have already done the Advanced Reporting course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 3,
+          "course_id": "CR023",
+          "course_title": "Cloud Operations Level 4",
+          "level": "Beginner",
+          "hours": 8,
+          "similarity": 0.0,
+          "match": "fallback (popular)",
+          "why": "Not a direct match to your interest: no other remaining course covers your topics, so this is the course most often taken across the whole organisation that you have not done yet."
+        }
+      ]
+    },
+    "E002": {
+      "department": "IT",
+      "interest": "Python data analysis automation",
+      "completed": [
+        "CR008 Data Analytics Level 2 (Intermediate)",
+        "CR020 Data Analytics Level 4 (Beginner)"
+      ],
+      "recs": [
+        {
+          "rank": 1,
+          "course_id": "CR014",
+          "course_title": "Data Analytics Level 3",
+          "level": "Advanced",
+          "hours": 14,
+          "similarity": 0.847,
+          "match": "interest match",
+          "why": "This course covers analysis, automation, data and python - the same topics you listed as your interest ('Python data analysis automation'). You have already finished the Intermediate Data Analytics course, so this is the natural next step up."
+        },
+        {
+          "rank": 2,
+          "course_id": "CR002",
+          "course_title": "Data Analytics Level 1",
+          "level": "Beginner",
+          "hours": 6,
+          "similarity": 0.847,
+          "match": "interest match",
+          "why": "This course covers analysis, automation, data and python - the same topics you listed as your interest ('Python data analysis automation'). You have already done the Intermediate Data Analytics course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 3,
+          "course_id": "CR023",
+          "course_title": "Cloud Operations Level 4",
+          "level": "Beginner",
+          "hours": 8,
+          "similarity": 0.0,
+          "match": "fallback (popular)",
+          "why": "Not a direct match to your interest: no other remaining course covers your topics, so this is the course most often taken among IT colleagues that you have not done yet."
+        }
+      ]
+    },
+    "E003": {
+      "department": "IT",
+      "interest": "Cybersecurity network security risk",
+      "completed": [
+        "CR009 Security Level 2 (Intermediate)",
+        "CR021 Security Level 4 (Beginner)"
+      ],
+      "recs": [
+        {
+          "rank": 1,
+          "course_id": "CR015",
+          "course_title": "Security Level 3",
+          "level": "Advanced",
+          "hours": 14,
+          "similarity": 0.893,
+          "match": "interest match",
+          "why": "This course covers cybersecurity, network, risk and security - the same topics you listed as your interest ('Cybersecurity network security risk'). You have already finished the Intermediate Security course, so this is the natural next step up."
+        },
+        {
+          "rank": 2,
+          "course_id": "CR003",
+          "course_title": "Security Level 1",
+          "level": "Beginner",
+          "hours": 6,
+          "similarity": 0.893,
+          "match": "interest match",
+          "why": "This course covers cybersecurity, network, risk and security - the same topics you listed as your interest ('Cybersecurity network security risk'). You have already done the Intermediate Security course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 3,
+          "course_id": "CR023",
+          "course_title": "Cloud Operations Level 4",
+          "level": "Beginner",
+          "hours": 8,
+          "similarity": 0.0,
+          "match": "fallback (popular)",
+          "why": "Not a direct match to your interest: no other remaining course covers your topics, so this is the course most often taken among IT colleagues that you have not done yet."
+        }
+      ]
+    },
+    "E004": {
+      "department": "HR",
+      "interest": "Leadership project management communication",
+      "completed": [
+        "CR010 Leadership Level 2 (Intermediate)",
+        "CR016 Leadership Level 3 (Advanced)"
+      ],
+      "recs": [
+        {
+          "rank": 1,
+          "course_id": "CR004",
+          "course_title": "Leadership Level 1",
+          "level": "Beginner",
+          "hours": 6,
+          "similarity": 0.893,
+          "match": "interest match",
+          "why": "This course covers communication, leadership, management and project - the same topics you listed as your interest ('Leadership project management communication'). You have already done the Advanced Leadership course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 2,
+          "course_id": "CR022",
+          "course_title": "Leadership Level 4",
+          "level": "Beginner",
+          "hours": 8,
+          "similarity": 0.893,
+          "match": "interest match",
+          "why": "This course covers communication, leadership, management and project - the same topics you listed as your interest ('Leadership project management communication'). You have already done the Advanced Leadership course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 3,
+          "course_id": "CR023",
+          "course_title": "Cloud Operations Level 4",
+          "level": "Beginner",
+          "hours": 8,
+          "similarity": 0.0,
+          "match": "fallback (popular)",
+          "why": "Not a direct match to your interest: no other remaining course covers your topics, so this is the course most often taken across the whole organisation that you have not done yet."
+        }
+      ]
+    },
+    "E005": {
+      "department": "IT",
+      "interest": "Cloud systems administration deployment",
+      "completed": [
+        "CR011 Cloud Operations Level 2 (Intermediate)",
+        "CR023 Cloud Operations Level 4 (Beginner)"
+      ],
+      "recs": [
+        {
+          "rank": 1,
+          "course_id": "CR017",
+          "course_title": "Cloud Operations Level 3",
+          "level": "Advanced",
+          "hours": 14,
+          "similarity": 0.786,
+          "match": "interest match",
+          "why": "This course covers administration, cloud, deployment and systems - the same topics you listed as your interest ('Cloud systems administration deployment'). You have already finished the Intermediate Cloud Operations course, so this is the natural next step up."
+        },
+        {
+          "rank": 2,
+          "course_id": "CR005",
+          "course_title": "Cloud Operations Level 1",
+          "level": "Beginner",
+          "hours": 6,
+          "similarity": 0.786,
+          "match": "interest match",
+          "why": "This course covers administration, cloud, deployment and systems - the same topics you listed as your interest ('Cloud systems administration deployment'). You have already done the Intermediate Cloud Operations course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 3,
+          "course_id": "CR003",
+          "course_title": "Security Level 1",
+          "level": "Beginner",
+          "hours": 6,
+          "similarity": 0.0,
+          "match": "fallback (popular)",
+          "why": "Not a direct match to your interest: no other remaining course covers your topics, so this is the course most often taken among IT colleagues that you have not done yet."
+        }
+      ]
+    },
+    "E006": {
+      "department": "Sales",
+      "interest": "Marketing customer analytics sales",
+      "completed": [
+        "CR018 Marketing Analytics Level 3 (Advanced)"
+      ],
+      "recs": [
+        {
+          "rank": 1,
+          "course_id": "CR006",
+          "course_title": "Marketing Analytics Level 1",
+          "level": "Beginner",
+          "hours": 6,
+          "similarity": 0.908,
+          "match": "interest match",
+          "why": "This course covers analytics, customer, marketing and sales - the same topics you listed as your interest ('Marketing customer analytics sales'). You have already done the Advanced Marketing Analytics course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 2,
+          "course_id": "CR024",
+          "course_title": "Marketing Analytics Level 4",
+          "level": "Beginner",
+          "hours": 8,
+          "similarity": 0.908,
+          "match": "interest match",
+          "why": "This course covers analytics, customer, marketing and sales - the same topics you listed as your interest ('Marketing customer analytics sales'). You have already done the Advanced Marketing Analytics course; this shorter course can fill any gaps in the basics."
+        },
+        {
+          "rank": 3,
+          "course_id": "CR012",
+          "course_title": "Marketing Analytics Level 2",
+          "level": "Intermediate",
+          "hours": 10,
+          "similarity": 0.908,
+          "match": "interest match",
+          "why": "This course covers analytics, customer, marketing and sales - the same topics you listed as your interest ('Marketing customer analytics sales'). You have already done the Advanced Marketing Analytics course; this shorter course can fill any gaps in the basics."
+        }
+      ]
+    }
+  },
+  "n_recs_dist": {
+    "3": 90
+  },
+  "n_match_dist": {
+    "2": 39,
+    "3": 51
+  },
+  "n_recs_already_completed": 0,
+  "baseline_summary": [
+    {
+      "method": "Content-based (ours)",
+      "precision_at_3": 0.833,
+      "avg_relevant": 2.5,
+      "avg_hours": 9.267
+    },
+    {
+      "method": "Department-popular",
+      "precision_at_3": 0.5,
+      "avg_relevant": 1.5,
+      "avg_hours": 9.207
+    },
+    {
+      "method": "Organisation-popular",
+      "precision_at_3": 0.093,
+      "avg_relevant": 0.278,
+      "avg_hours": 7.207
+    }
+  ],
+  "baseline_by_dept": [
+    {
+      "department": "Finance",
+      "Content-based (ours)": 0.84,
+      "Department-popular": 0.84,
+      "Organisation-popular": 0.27
+    },
+    {
+      "department": "HR",
+      "Content-based (ours)": 0.8,
+      "Department-popular": 0.8,
+      "Organisation-popular": 0.16
+    },
+    {
+      "department": "IT",
+      "Content-based (ours)": 0.83,
+      "Department-popular": 0.16,
+      "Organisation-popular": 0.04
+    },
+    {
+      "department": "Sales",
+      "Content-based (ours)": 0.87,
+      "Department-popular": 0.87,
+      "Organisation-popular": 0.0
+    }
+  ],
+  "personalisation_example": [
+    {
+      "employee_id": "E005",
+      "interest": "Cloud systems administration deployment",
+      "department baseline": "Security Level 1, Security Level 2, Data Analytics Level 3",
+      "content-based": "Cloud Operations Level 3, Cloud Operations Level 1"
+    },
+    {
+      "employee_id": "E003",
+      "interest": "Cybersecurity network security risk",
+      "department baseline": "Cloud Operations Level 4, Security Level 1, Data Analytics Level 3",
+      "content-based": "Security Level 3, Security Level 1"
+    },
+    {
+      "employee_id": "E002",
+      "interest": "Python data analysis automation",
+      "department baseline": "Cloud Operations Level 4, Security Level 1, Security Level 2",
+      "content-based": "Data Analytics Level 3, Data Analytics Level 1"
+    }
+  ],
+  "holdout_tests": 90,
+  "holdout_hit_rate": {
+    "Content-based (ours)": 1.0,
+    "Department-popular": 0.667,
+    "Organisation-popular": 0.222
+  },
+  "sample_employees": [
+    "E001",
+    "E002",
+    "E003",
+    "E004",
+    "E005",
+    "E006"
+  ]
+}

@@ -1,0 +1,271 @@
+employee_id,department,method,n,relevant,hours,precision
+E001,Finance,Content-based (ours),3,2,8.666666666666666,0.6666666666666666
+E001,Finance,Department-popular,3,2,8.666666666666666,0.6666666666666666
+E001,Finance,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E002,IT,Content-based (ours),3,2,9.333333333333334,0.6666666666666666
+E002,IT,Department-popular,3,0,8.0,0.0
+E002,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E003,IT,Content-based (ours),3,2,9.333333333333334,0.6666666666666666
+E003,IT,Department-popular,3,1,9.333333333333334,0.3333333333333333
+E003,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E004,HR,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E004,HR,Department-popular,3,2,7.333333333333333,0.6666666666666666
+E004,HR,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E005,IT,Content-based (ours),3,2,8.666666666666666,0.6666666666666666
+E005,IT,Department-popular,3,0,10.0,0.0
+E005,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E006,Sales,Content-based (ours),3,3,8.0,1.0
+E006,Sales,Department-popular,3,3,8.0,1.0
+E006,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E007,Finance,Content-based (ours),3,2,10.666666666666666,0.6666666666666666
+E007,Finance,Department-popular,3,2,10.666666666666666,0.6666666666666666
+E007,Finance,Organisation-popular,3,0,6.666666666666667,0.0
+E008,IT,Content-based (ours),3,3,10.666666666666666,1.0
+E008,IT,Department-popular,3,0,8.0,0.0
+E008,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E009,IT,Content-based (ours),3,3,10.666666666666666,1.0
+E009,IT,Department-popular,3,1,10.666666666666666,0.3333333333333333
+E009,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E010,HR,Content-based (ours),3,3,10.0,1.0
+E010,HR,Department-popular,3,3,10.0,1.0
+E010,HR,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E011,IT,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E011,IT,Department-popular,3,0,10.0,0.0
+E011,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E012,Sales,Content-based (ours),3,3,9.333333333333334,1.0
+E012,Sales,Department-popular,3,3,9.333333333333334,1.0
+E012,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E013,Finance,Content-based (ours),3,3,10.0,1.0
+E013,Finance,Department-popular,3,3,10.0,1.0
+E013,Finance,Organisation-popular,3,1,6.666666666666667,0.3333333333333333
+E014,IT,Content-based (ours),3,2,8.0,0.6666666666666666
+E014,IT,Department-popular,3,0,8.0,0.0
+E014,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E015,IT,Content-based (ours),3,2,10.0,0.6666666666666666
+E015,IT,Department-popular,3,0,10.0,0.0
+E015,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E016,HR,Content-based (ours),3,2,8.0,0.6666666666666666
+E016,HR,Department-popular,3,2,8.0,0.6666666666666666
+E016,HR,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E017,IT,Content-based (ours),3,3,10.0,1.0
+E017,IT,Department-popular,3,0,10.0,0.0
+E017,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E018,Sales,Content-based (ours),3,3,8.0,1.0
+E018,Sales,Department-popular,3,3,8.0,1.0
+E018,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E019,Finance,Content-based (ours),3,3,8.0,1.0
+E019,Finance,Department-popular,3,3,8.0,1.0
+E019,Finance,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E020,IT,Content-based (ours),3,3,9.333333333333334,1.0
+E020,IT,Department-popular,3,0,8.0,0.0
+E020,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E021,IT,Content-based (ours),3,2,9.333333333333334,0.6666666666666666
+E021,IT,Department-popular,3,1,9.333333333333334,0.3333333333333333
+E021,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E022,HR,Content-based (ours),3,2,10.0,0.6666666666666666
+E022,HR,Department-popular,3,2,10.0,0.6666666666666666
+E022,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E023,IT,Content-based (ours),3,2,10.0,0.6666666666666666
+E023,IT,Department-popular,3,0,10.0,0.0
+E023,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E024,Sales,Content-based (ours),3,2,8.666666666666666,0.6666666666666666
+E024,Sales,Department-popular,3,2,9.333333333333334,0.6666666666666666
+E024,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E025,Finance,Content-based (ours),3,3,10.666666666666666,1.0
+E025,Finance,Department-popular,3,3,10.666666666666666,1.0
+E025,Finance,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E026,IT,Content-based (ours),3,3,8.0,1.0
+E026,IT,Department-popular,3,0,8.0,0.0
+E026,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E027,IT,Content-based (ours),3,2,9.333333333333334,0.6666666666666666
+E027,IT,Department-popular,3,1,9.333333333333334,0.3333333333333333
+E027,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E028,HR,Content-based (ours),3,2,10.0,0.6666666666666666
+E028,HR,Department-popular,3,2,10.0,0.6666666666666666
+E028,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E029,IT,Content-based (ours),3,2,8.0,0.6666666666666666
+E029,IT,Department-popular,3,1,8.0,0.3333333333333333
+E029,IT,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E030,Sales,Content-based (ours),3,3,9.333333333333334,1.0
+E030,Sales,Department-popular,3,3,9.333333333333334,1.0
+E030,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E031,Finance,Content-based (ours),3,2,10.0,0.6666666666666666
+E031,Finance,Department-popular,3,2,10.0,0.6666666666666666
+E031,Finance,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E032,IT,Content-based (ours),3,3,10.0,1.0
+E032,IT,Department-popular,3,0,8.0,0.0
+E032,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E033,IT,Content-based (ours),3,2,8.0,0.6666666666666666
+E033,IT,Department-popular,3,2,8.0,0.6666666666666666
+E033,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E034,HR,Content-based (ours),3,3,10.666666666666666,1.0
+E034,HR,Department-popular,3,3,10.666666666666666,1.0
+E034,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E035,IT,Content-based (ours),3,2,6.666666666666667,0.6666666666666666
+E035,IT,Department-popular,3,1,8.0,0.3333333333333333
+E035,IT,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E036,Sales,Content-based (ours),3,3,10.666666666666666,1.0
+E036,Sales,Department-popular,3,3,10.666666666666666,1.0
+E036,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E037,Finance,Content-based (ours),3,2,10.666666666666666,0.6666666666666666
+E037,Finance,Department-popular,3,2,10.666666666666666,0.6666666666666666
+E037,Finance,Organisation-popular,3,0,6.666666666666667,0.0
+E038,IT,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E038,IT,Department-popular,3,0,8.0,0.0
+E038,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E039,IT,Content-based (ours),3,3,8.0,1.0
+E039,IT,Department-popular,3,2,8.0,0.6666666666666666
+E039,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E040,HR,Content-based (ours),3,2,10.0,0.6666666666666666
+E040,HR,Department-popular,3,2,10.0,0.6666666666666666
+E040,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E041,IT,Content-based (ours),3,3,10.666666666666666,1.0
+E041,IT,Department-popular,3,1,8.0,0.3333333333333333
+E041,IT,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E042,Sales,Content-based (ours),3,3,10.666666666666666,1.0
+E042,Sales,Department-popular,3,3,10.666666666666666,1.0
+E042,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E043,Finance,Content-based (ours),3,2,10.666666666666666,0.6666666666666666
+E043,Finance,Department-popular,3,2,10.666666666666666,0.6666666666666666
+E043,Finance,Organisation-popular,3,0,6.666666666666667,0.0
+E044,IT,Content-based (ours),3,3,10.0,1.0
+E044,IT,Department-popular,3,0,8.0,0.0
+E044,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E045,IT,Content-based (ours),3,3,9.333333333333334,1.0
+E045,IT,Department-popular,3,1,9.333333333333334,0.3333333333333333
+E045,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E046,HR,Content-based (ours),3,3,8.0,1.0
+E046,HR,Department-popular,3,3,8.0,1.0
+E046,HR,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E047,IT,Content-based (ours),3,3,10.0,1.0
+E047,IT,Department-popular,3,0,10.0,0.0
+E047,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E048,Sales,Content-based (ours),3,3,9.333333333333334,1.0
+E048,Sales,Department-popular,3,3,9.333333333333334,1.0
+E048,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E049,Finance,Content-based (ours),3,3,9.333333333333334,1.0
+E049,Finance,Department-popular,3,3,9.333333333333334,1.0
+E049,Finance,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E050,IT,Content-based (ours),3,3,8.0,1.0
+E050,IT,Department-popular,3,0,8.0,0.0
+E050,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E051,IT,Content-based (ours),3,3,10.666666666666666,1.0
+E051,IT,Department-popular,3,1,10.666666666666666,0.3333333333333333
+E051,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E052,HR,Content-based (ours),3,2,10.0,0.6666666666666666
+E052,HR,Department-popular,3,2,10.0,0.6666666666666666
+E052,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E053,IT,Content-based (ours),3,3,10.666666666666666,1.0
+E053,IT,Department-popular,3,1,8.0,0.3333333333333333
+E053,IT,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E054,Sales,Content-based (ours),3,3,8.0,1.0
+E054,Sales,Department-popular,3,3,8.0,1.0
+E054,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E055,Finance,Content-based (ours),3,2,9.333333333333334,0.6666666666666666
+E055,Finance,Department-popular,3,2,9.333333333333334,0.6666666666666666
+E055,Finance,Organisation-popular,3,1,6.666666666666667,0.3333333333333333
+E056,IT,Content-based (ours),3,2,8.0,0.6666666666666666
+E056,IT,Department-popular,3,0,8.0,0.0
+E056,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E057,IT,Content-based (ours),3,2,10.666666666666666,0.6666666666666666
+E057,IT,Department-popular,3,1,10.666666666666666,0.3333333333333333
+E057,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E058,HR,Content-based (ours),3,3,10.0,1.0
+E058,HR,Department-popular,3,3,10.0,1.0
+E058,HR,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E059,IT,Content-based (ours),3,3,10.0,1.0
+E059,IT,Department-popular,3,0,10.0,0.0
+E059,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E060,Sales,Content-based (ours),3,2,9.333333333333334,0.6666666666666666
+E060,Sales,Department-popular,3,2,10.0,0.6666666666666666
+E060,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E061,Finance,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E061,Finance,Department-popular,3,2,7.333333333333333,0.6666666666666666
+E061,Finance,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E062,IT,Content-based (ours),3,2,8.0,0.6666666666666666
+E062,IT,Department-popular,3,0,8.0,0.0
+E062,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E063,IT,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E063,IT,Department-popular,3,1,9.333333333333334,0.3333333333333333
+E063,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E064,HR,Content-based (ours),3,2,10.0,0.6666666666666666
+E064,HR,Department-popular,3,2,10.0,0.6666666666666666
+E064,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E065,IT,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E065,IT,Department-popular,3,0,10.0,0.0
+E065,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E066,Sales,Content-based (ours),3,2,8.0,0.6666666666666666
+E066,Sales,Department-popular,3,2,8.666666666666666,0.6666666666666666
+E066,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E067,Finance,Content-based (ours),3,3,10.666666666666666,1.0
+E067,Finance,Department-popular,3,3,10.666666666666666,1.0
+E067,Finance,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E068,IT,Content-based (ours),3,3,9.333333333333334,1.0
+E068,IT,Department-popular,3,0,8.0,0.0
+E068,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E069,IT,Content-based (ours),3,2,8.666666666666666,0.6666666666666666
+E069,IT,Department-popular,3,1,10.666666666666666,0.3333333333333333
+E069,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E070,HR,Content-based (ours),3,2,10.666666666666666,0.6666666666666666
+E070,HR,Department-popular,3,2,10.666666666666666,0.6666666666666666
+E070,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E071,IT,Content-based (ours),3,3,9.333333333333334,1.0
+E071,IT,Department-popular,3,1,8.0,0.3333333333333333
+E071,IT,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E072,Sales,Content-based (ours),3,3,8.0,1.0
+E072,Sales,Department-popular,3,3,8.0,1.0
+E072,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E073,Finance,Content-based (ours),3,3,10.0,1.0
+E073,Finance,Department-popular,3,3,10.0,1.0
+E073,Finance,Organisation-popular,3,1,6.666666666666667,0.3333333333333333
+E074,IT,Content-based (ours),3,3,10.0,1.0
+E074,IT,Department-popular,3,0,8.0,0.0
+E074,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E075,IT,Content-based (ours),3,3,10.0,1.0
+E075,IT,Department-popular,3,2,8.0,0.6666666666666666
+E075,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E076,HR,Content-based (ours),3,3,10.0,1.0
+E076,HR,Department-popular,3,3,10.0,1.0
+E076,HR,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E077,IT,Content-based (ours),3,3,10.666666666666666,1.0
+E077,IT,Department-popular,3,1,8.0,0.3333333333333333
+E077,IT,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E078,Sales,Content-based (ours),3,2,10.0,0.6666666666666666
+E078,Sales,Department-popular,3,2,10.666666666666666,0.6666666666666666
+E078,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E079,Finance,Content-based (ours),3,3,10.0,1.0
+E079,Finance,Department-popular,3,3,10.0,1.0
+E079,Finance,Organisation-popular,3,1,6.666666666666667,0.3333333333333333
+E080,IT,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E080,IT,Department-popular,3,0,8.0,0.0
+E080,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E081,IT,Content-based (ours),3,2,10.0,0.6666666666666666
+E081,IT,Department-popular,3,0,10.0,0.0
+E081,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E082,HR,Content-based (ours),3,2,10.0,0.6666666666666666
+E082,HR,Department-popular,3,2,10.0,0.6666666666666666
+E082,HR,Organisation-popular,3,0,7.333333333333333,0.0
+E083,IT,Content-based (ours),3,2,10.0,0.6666666666666666
+E083,IT,Department-popular,3,0,10.0,0.0
+E083,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E084,Sales,Content-based (ours),3,2,6.666666666666667,0.6666666666666666
+E084,Sales,Department-popular,3,2,7.333333333333333,0.6666666666666666
+E084,Sales,Organisation-popular,3,0,7.333333333333333,0.0
+E085,Finance,Content-based (ours),3,3,10.0,1.0
+E085,Finance,Department-popular,3,3,10.0,1.0
+E085,Finance,Organisation-popular,3,1,6.666666666666667,0.3333333333333333
+E086,IT,Content-based (ours),3,3,9.333333333333334,1.0
+E086,IT,Department-popular,3,0,8.0,0.0
+E086,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E087,IT,Content-based (ours),3,3,10.666666666666666,1.0
+E087,IT,Department-popular,3,1,10.666666666666666,0.3333333333333333
+E087,IT,Organisation-popular,3,0,7.333333333333333,0.0
+E088,HR,Content-based (ours),3,3,10.0,1.0
+E088,HR,Department-popular,3,3,10.0,1.0
+E088,HR,Organisation-popular,3,1,7.333333333333333,0.3333333333333333
+E089,IT,Content-based (ours),3,2,7.333333333333333,0.6666666666666666
+E089,IT,Department-popular,3,0,10.0,0.0
+E089,IT,Organisation-popular,3,0,6.666666666666667,0.0
+E090,Sales,Content-based (ours),3,2,8.0,0.6666666666666666
+E090,Sales,Department-popular,3,2,8.666666666666666,0.6666666666666666
+E090,Sales,Organisation-popular,3,0,7.333333333333333,0.0

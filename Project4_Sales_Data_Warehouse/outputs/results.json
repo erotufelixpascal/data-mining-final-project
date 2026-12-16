@@ -1,0 +1,176 @@
+{
+  "dq_checks": {
+    "sales: missing sale_id": 0,
+    "sales: duplicate sale_id": 0,
+    "sales: fully duplicated rows": 0,
+    "sales: missing branch_id / product_id": 0,
+    "sales: unparseable or missing sale_date": 0,
+    "sales: quantity missing / non-numeric": 0,
+    "sales: quantity <= 0": 0,
+    "sales: quantity not a whole number": 0,
+    "sales: unit price missing or <= 0": 0,
+    "sales: branch_id not in branches (orphan FK)": 0,
+    "sales: product_id not in products (orphan FK)": 0,
+    "products: duplicate product_id": 0,
+    "branches: duplicate branch_id": 0
+  },
+  "price_diff_rows": 0,
+  "source_rows": 750,
+  "valid_rows": 750,
+  "rejected_rows": 0,
+  "row_counts": {
+    "dim_date": 181,
+    "dim_product": 12,
+    "dim_branch": 3,
+    "fact_sales": 750,
+    "etl_rejected_sales": 0
+  },
+  "fk_violations": 0,
+  "reconciliation": {
+    "source_total": 175622000,
+    "warehouse_total": 175622000,
+    "all_passed": true
+  },
+  "total_revenue": 175622000,
+  "insights": [
+    "Branches perform very similarly: Mbarara leads with 59.3M UGX and Kampala trails with 57.5M \u2014 a spread of only 3.0% of the average.",
+    "Revenue peaked in 2026-05 (33.5M) and was lowest in 2026-04 (24.9M). The sharpest single dip was Kampala in 2026-02 at 4.9M, 49% below that branch's own monthly average.",
+    "Household (38.5%) and Groceries (37.1%) drive most revenue; Stationery is 24.4% overall but its share varies by branch (Jinja 33%, Kampala 21%, Mbarara 20%).",
+    "The top-5 products generate 62% of revenue; the leader is Groceries 1 (25.8M)."
+  ],
+  "by_month": [
+    {
+      "year_month": "2026-01",
+      "sale_lines": 130,
+      "units_sold": 431,
+      "revenue_ugx": 29207000
+    },
+    {
+      "year_month": "2026-02",
+      "sale_lines": 126,
+      "units_sold": 410,
+      "revenue_ugx": 26975000
+    },
+    {
+      "year_month": "2026-03",
+      "sale_lines": 115,
+      "units_sold": 412,
+      "revenue_ugx": 29827000
+    },
+    {
+      "year_month": "2026-04",
+      "sale_lines": 101,
+      "units_sold": 370,
+      "revenue_ugx": 24937000
+    },
+    {
+      "year_month": "2026-05",
+      "sale_lines": 139,
+      "units_sold": 479,
+      "revenue_ugx": 33497000
+    },
+    {
+      "year_month": "2026-06",
+      "sale_lines": 139,
+      "units_sold": 454,
+      "revenue_ugx": 31179000
+    }
+  ],
+  "by_branch": [
+    {
+      "branch_name": "Mbarara",
+      "region": "Western",
+      "sale_lines": 249,
+      "units_sold": 858,
+      "revenue_ugx": 59289000,
+      "pct_of_total": 33.8
+    },
+    {
+      "branch_name": "Jinja",
+      "region": "Eastern",
+      "sale_lines": 258,
+      "units_sold": 853,
+      "revenue_ugx": 58786000,
+      "pct_of_total": 33.5
+    },
+    {
+      "branch_name": "Kampala",
+      "region": "Central",
+      "sale_lines": 243,
+      "units_sold": 845,
+      "revenue_ugx": 57547000,
+      "pct_of_total": 32.8
+    }
+  ],
+  "by_category": [
+    {
+      "category": "Household",
+      "sale_lines": 272,
+      "units_sold": 932,
+      "revenue_ugx": 67660000,
+      "pct_of_total": 38.5
+    },
+    {
+      "category": "Groceries",
+      "sale_lines": 234,
+      "units_sold": 808,
+      "revenue_ugx": 65177000,
+      "pct_of_total": 37.1
+    },
+    {
+      "category": "Stationery",
+      "sale_lines": 244,
+      "units_sold": 816,
+      "revenue_ugx": 42785000,
+      "pct_of_total": 24.4
+    }
+  ],
+  "top5": [
+    {
+      "product_id": "S001",
+      "product_name": "Groceries 1",
+      "category": "Groceries",
+      "units_sold": 217,
+      "revenue_ugx": 25823000
+    },
+    {
+      "product_id": "S005",
+      "product_name": "Household 1",
+      "category": "Household",
+      "units_sold": 226,
+      "revenue_ugx": 25764000
+    },
+    {
+      "product_id": "S009",
+      "product_name": "Stationery 1",
+      "category": "Stationery",
+      "units_sold": 217,
+      "revenue_ugx": 20832000
+    },
+    {
+      "product_id": "S008",
+      "product_name": "Household 4",
+      "category": "Household",
+      "units_sold": 240,
+      "revenue_ugx": 18960000
+    },
+    {
+      "product_id": "S007",
+      "product_name": "Household 3",
+      "category": "Household",
+      "units_sold": 226,
+      "revenue_ugx": 17176000
+    }
+  ],
+  "worst_branch_month": {
+    "month": "2026-02",
+    "branch": "Kampala",
+    "revenue": 4893000,
+    "pct_below_avg": 49.0
+  },
+  "stationery_share_by_branch": {
+    "Jinja": 32.5,
+    "Kampala": 20.8,
+    "Mbarara": 19.7
+  }
+}

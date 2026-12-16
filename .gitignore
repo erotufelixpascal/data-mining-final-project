@@ -1,0 +1,15 @@
+# Python virtual environment (recreate with: uv venv --python 3.14 .venv && uv pip install --python .venv\Scripts\python.exe -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

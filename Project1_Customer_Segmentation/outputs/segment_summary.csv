@@ -1,0 +1,7 @@
+cluster,segment,customers,share_pct,revenue_share_pct,monthly_visits,monthly_spend_ugx,avg_basket_items,membership_months
+5,High-value loyalists,76,16.9,30.1,17.2,511578.9,7.0,37.0
+2,High-value newcomers,72,16.0,30.9,17.1,554041.7,6.7,14.1
+1,Regular established,78,17.3,16.2,8.9,267833.3,4.6,37.1
+4,Regular newcomers,76,16.9,14.9,8.6,253223.7,4.5,12.4
+0,Light established,75,16.7,4.0,3.0,68080.0,1.9,36.9
+3,Light newcomers,73,16.2,4.0,2.9,71328.8,2.2,12.5

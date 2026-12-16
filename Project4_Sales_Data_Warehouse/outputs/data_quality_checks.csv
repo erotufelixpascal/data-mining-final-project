@@ -1,0 +1,14 @@
+check,rows_flagged
+sales: missing sale_id,0
+sales: duplicate sale_id,0
+sales: fully duplicated rows,0
+sales: missing branch_id / product_id,0
+sales: unparseable or missing sale_date,0
+sales: quantity missing / non-numeric,0
+sales: quantity <= 0,0
+sales: quantity not a whole number,0
+sales: unit price missing or <= 0,0
+sales: branch_id not in branches (orphan FK),0
+sales: product_id not in products (orphan FK),0
+products: duplicate product_id,0
+branches: duplicate branch_id,0

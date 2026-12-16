@@ -1,0 +1,4 @@
+method,precision_at_3,avg_relevant,avg_hours
+Content-based (ours),0.833,2.5,9.267
+Department-popular,0.5,1.5,9.207
+Organisation-popular,0.093,0.278,7.207

@@ -1,0 +1,6 @@
+check,source_csv,warehouse,passed
+Total revenue,"175,622,000","175,622,000",True
+Sale lines,750,750,True
+Branch totals match,-,-,True
+Monthly totals match,-,-,True
+Category sum = total,-,"175,622,000",True
